@@ -1,0 +1,310 @@
+23:41:08 | INFO | NumExpr defaulting to 8 threads.
+23:42:05 | INFO | Failed to extract font properties from /System/Library/Fonts/LastResort.otf: tuple indices must be integers or slices, not str
+23:42:06 | INFO | Failed to extract font properties from /System/Library/Fonts/Apple Color Emoji.ttc: In FT2Font: Could not set the fontsize (error code 0x17)
+23:42:06 | INFO | Failed to extract font properties from /System/Library/Fonts/Supplemental/NISC18030.ttf: In FT2Font: Could not set the fontsize (error code 0x17)
+23:42:06 | INFO | generated new fontManager
+23:43:24 | INFO | NumExpr defaulting to 8 threads.
+23:43:30 | INFO | ============================================================
+23:43:30 | INFO |   SENTINEL — Financial Anomaly Detection Engine
+23:43:30 | INFO |   Training Pipeline
+23:43:30 | INFO | ============================================================
+23:43:30 | INFO | 
+[1/5] Pulling financial data from SEC EDGAR...
+23:43:30 | INFO | Using random sample of 50 S&P 500 tickers...
+23:43:33 | ERROR | Failed to load S&P 500 tickers: HTTP Error 403: Forbidden
+23:43:33 | INFO | Downloading SEC ticker → CIK map...
+00:03:28 | INFO | NumExpr defaulting to 8 threads.
+00:03:36 | INFO | ============================================================
+00:03:36 | INFO |   SENTINEL — Financial Anomaly Detection Engine
+00:03:36 | INFO |   Training Pipeline
+00:03:36 | INFO | ============================================================
+00:03:36 | INFO | 
+[1/5] Pulling financial data from SEC EDGAR...
+00:03:36 | INFO | Using random sample of 50 S&P 500 tickers...
+00:03:36 | INFO | Downloading SEC ticker → CIK map...
+00:03:36 | INFO | Loaded 10,353 tickers
+00:03:41 | INFO | PEP: 18 annual filings parsed
+00:03:42 | INFO | AMZN: 18 annual filings parsed
+00:03:43 | INFO | AAPL: 17 annual filings parsed
+00:03:44 | INFO | WMT: 18 annual filings parsed
+00:03:46 | INFO | JNJ: 8 annual filings parsed
+00:03:48 | INFO | JPM: 18 annual filings parsed
+00:03:49 | INFO | CRM: 18 annual filings parsed
+00:03:50 | INFO | META: 15 annual filings parsed
+00:03:51 | INFO | AVGO: 5 annual filings parsed
+00:03:53 | INFO | CSCO: 15 annual filings parsed
+00:03:54 | INFO | GOOGL: 12 annual filings parsed
+00:03:55 | INFO | PFE: 16 annual filings parsed
+00:03:56 | INFO | MA: 6 annual filings parsed
+00:03:58 | INFO | MSFT: 15 annual filings parsed
+00:04:00 | INFO | COST: 15 annual filings parsed
+00:04:01 | INFO | XOM: 15 annual filings parsed
+00:04:03 | INFO | NFLX: 18 annual filings parsed
+00:04:06 | INFO | NKE: 17 annual filings parsed
+00:04:07 | INFO | TMO: 9 annual filings parsed
+00:04:08 | INFO | V: 18 annual filings parsed
+00:04:11 | INFO | BAC: 16 annual filings parsed
+00:04:13 | INFO | UNH: 18 annual filings parsed
+00:04:14 | INFO | HD: 18 annual filings parsed
+00:04:15 | INFO | NVDA: 18 annual filings parsed
+00:04:17 | INFO | TSLA: 14 annual filings parsed
+00:04:18 | INFO | ADBE: 18 annual filings parsed
+00:04:19 | INFO | ABT: 15 annual filings parsed
+00:04:21 | INFO | PG: 18 annual filings parsed
+00:04:22 | INFO | DIS: 3 annual filings parsed
+00:04:24 | INFO | KO: 10 annual filings parsed
+00:04:24 | INFO | Retrieved 439 company-years across 30 companies
+00:29:47 | INFO | NumExpr defaulting to 8 threads.
+00:29:55 | INFO | ============================================================
+00:29:55 | INFO |   SENTINEL — Financial Anomaly Detection Engine
+00:29:55 | INFO |   Training Pipeline
+00:29:55 | INFO | ============================================================
+00:29:55 | INFO | 
+[1/5] Pulling financial data from SEC EDGAR...
+00:29:55 | INFO | Using random sample of 50 S&P 500 tickers...
+00:29:55 | INFO | PEP: 18 annual filings parsed
+00:29:56 | INFO | AMZN: 18 annual filings parsed
+00:29:56 | INFO | AAPL: 17 annual filings parsed
+00:29:56 | INFO | WMT: 18 annual filings parsed
+00:29:57 | INFO | JNJ: 8 annual filings parsed
+00:29:57 | INFO | JPM: 18 annual filings parsed
+00:29:57 | INFO | CRM: 18 annual filings parsed
+00:29:57 | INFO | META: 15 annual filings parsed
+00:29:58 | INFO | AVGO: 5 annual filings parsed
+00:29:58 | INFO | CSCO: 15 annual filings parsed
+00:29:58 | INFO | GOOGL: 12 annual filings parsed
+00:29:58 | INFO | PFE: 16 annual filings parsed
+00:29:58 | INFO | MA: 6 annual filings parsed
+00:29:59 | INFO | MSFT: 15 annual filings parsed
+00:29:59 | INFO | COST: 15 annual filings parsed
+00:29:59 | INFO | XOM: 15 annual filings parsed
+00:29:59 | INFO | NFLX: 18 annual filings parsed
+00:29:59 | INFO | NKE: 17 annual filings parsed
+00:29:59 | INFO | TMO: 9 annual filings parsed
+00:30:00 | INFO | V: 18 annual filings parsed
+00:30:00 | INFO | BAC: 16 annual filings parsed
+00:30:00 | INFO | UNH: 18 annual filings parsed
+00:30:00 | INFO | HD: 18 annual filings parsed
+00:30:00 | INFO | NVDA: 18 annual filings parsed
+00:30:00 | INFO | TSLA: 14 annual filings parsed
+00:30:00 | INFO | ADBE: 18 annual filings parsed
+00:30:01 | INFO | ABT: 15 annual filings parsed
+00:30:01 | INFO | PG: 18 annual filings parsed
+00:30:01 | INFO | DIS: 3 annual filings parsed
+00:30:01 | INFO | KO: 10 annual filings parsed
+00:30:01 | INFO | Retrieved 439 company-years across 30 companies
+00:30:02 | INFO | Saved to data/processed/financials.parquet
+00:30:02 | INFO | Retrieved 439 company-years across 30 companies
+00:30:02 | INFO | 
+[2/5] Engineering features...
+00:30:02 | INFO | Engineering features for 439 company-years...
+00:30:02 | INFO | ✓ Beneish M-Score computed
+00:30:02 | INFO | ✓ Altman Z-Score computed
+00:30:02 | INFO | ✓ Earnings quality features computed
+00:30:02 | INFO | ✓ Accruals features computed
+00:30:02 | INFO | ✓ Revenue quality features computed
+00:30:02 | INFO | ✓ Leverage & liquidity features computed
+00:30:02 | INFO | ✓ Profitability features computed
+00:30:03 | INFO | ✓ Temporal features computed
+00:30:03 | INFO | ✓ Peer normalisation computed
+00:30:03 | INFO | Feature matrix: 355 rows × 88 features
+00:30:03 | INFO | Feature matrix: 355 rows × 88 features
+00:30:03 | INFO | Features: ['gross_profit', 'operating_income', 'rd_expense', 'sga_expense', 'depreciation', 'current_assets', 'total_liabilities', 'current_liabilities', 'stockholders_equity', 'retained_earnings']... (and 78 more)
+00:30:03 | INFO | 
+[3/5] Training anomaly detection models...
+00:30:03 | INFO | Using device: cpu
+00:30:03 | INFO | Fitting SentinelModel on 355 samples × 88 features...
+00:30:03 | INFO | Training Isolation Forest...
+00:30:04 | INFO |   Isolation Forest: score range [0.341, 0.611]
+00:30:04 | INFO | Training Autoencoder...
+00:30:08 | INFO |   Epoch  20/80 | Loss: 1496.16807
+00:30:08 | INFO |   Epoch  40/80 | Loss: 1421.05669
+00:30:08 | INFO |   Epoch  60/80 | Loss: 1342.51266
+00:30:09 | INFO |   Epoch  80/80 | Loss: 1254.36041
+00:30:09 | INFO |   Autoencoder: recon error range [0.3497, 143084.4844]
+00:30:09 | INFO | ✓ SentinelModel fitted
+00:30:09 | INFO | 
+[4/5] Scoring training data...
+00:30:09 | INFO | 
+Score distribution:
+00:30:09 | INFO |   RED   :     1 (0.3%)
+00:30:09 | INFO |   AMBER :     2 (0.6%)
+00:30:09 | INFO |   GREEN :   352 (99.2%)
+00:30:09 | INFO | 
+Top 10 most anomalous company-years:
+00:30:09 | INFO | 
+ticker  fiscal_year  sentinel_score  iso_score  ae_score risk_tier
+  AMZN         2012            66.1       15.2     100.0       RED
+  TSLA         2012            40.1      100.0       0.2     AMBER
+  TSLA         2013            38.2       94.8       0.4     AMBER
+  NVDA         2025            32.1       79.3       0.6     GREEN
+  NVDA         2019            31.5       69.6       6.1     GREEN
+  AAPL         2021            30.6       76.5       0.0     GREEN
+  TSLA         2016            29.8       74.2       0.1     GREEN
+  TSLA         2011            29.4       73.2       0.1     GREEN
+ GOOGL         2025            29.2       56.9      10.8     GREEN
+  MSFT         2016            28.3       61.4       6.1     GREEN
+00:30:09 | INFO | 
+[5/5] Validating on known fraud cases...
+00:30:09 | INFO | Building fraud validation dataset...
+00:30:09 | ERROR | Ticker 'ENE' not found in SEC database
+00:30:09 | ERROR | Ticker 'WCOEQ' not found in SEC database
+00:30:09 | ERROR | Ticker 'TYCO' not found in SEC database
+00:30:09 | ERROR | Ticker 'HLTH' not found in SEC database
+00:30:09 | ERROR | Ticker 'LK' not found in SEC database
+00:30:09 | WARNING | No fraud cases retrieved
+00:30:09 | WARNING | Fraud validation data not available (delisted tickers)
+00:30:09 | INFO | 
+Saving model...
+00:30:09 | INFO | ✓ Model saved to models/weights/
+00:30:09 | INFO | 
+============================================================
+00:30:09 | INFO |   Training complete.
+00:30:09 | INFO |   Run the dashboard: streamlit run dashboard/app.py
+00:30:09 | INFO | ============================================================
+18:39:58 | INFO | NumExpr defaulting to 8 threads.
+18:40:05 | INFO | ============================================================
+18:40:05 | INFO |   SENTINEL — Financial Anomaly Detection Engine
+18:40:05 | INFO |   Training Pipeline
+18:40:05 | INFO | ============================================================
+18:40:05 | INFO | 
+[1/5] Pulling financial data from SEC EDGAR...
+18:40:05 | INFO | Using specified tickers: ['AAPL', 'MSFT', 'GOOGL', 'AMZN', 'META', 'NVDA', 'TSLA', 'JPM', 'JNJ', 'V', 'PG', 'UNH', 'HD', 'MA', 'DIS', 'BAC', 'XOM', 'CSCO', 'PFE', 'KO', 'PEP', 'NFLX', 'ADBE', 'WMT', 'CRM', 'TMO', 'ABT', 'COST', 'AVGO', 'NKE', 'GS', 'MS', 'C', 'WFC', 'BLK', 'SPGI', 'MMC', 'AON', 'TRV', 'ALL', 'PGR']
+18:40:05 | INFO | AAPL: 17 annual filings parsed
+18:40:05 | INFO | MSFT: 15 annual filings parsed
+18:40:05 | INFO | GOOGL: 12 annual filings parsed
+18:40:05 | INFO | AMZN: 18 annual filings parsed
+18:40:05 | INFO | META: 15 annual filings parsed
+18:40:06 | INFO | NVDA: 18 annual filings parsed
+18:40:06 | INFO | TSLA: 14 annual filings parsed
+18:40:06 | INFO | JPM: 18 annual filings parsed
+18:40:06 | INFO | JNJ: 8 annual filings parsed
+18:40:06 | INFO | V: 18 annual filings parsed
+18:40:06 | INFO | PG: 18 annual filings parsed
+18:40:06 | INFO | UNH: 18 annual filings parsed
+18:40:06 | INFO | HD: 18 annual filings parsed
+18:40:07 | INFO | MA: 6 annual filings parsed
+18:40:07 | INFO | DIS: 3 annual filings parsed
+18:40:07 | INFO | BAC: 16 annual filings parsed
+18:40:07 | INFO | XOM: 15 annual filings parsed
+18:40:07 | INFO | CSCO: 15 annual filings parsed
+18:40:07 | INFO | PFE: 16 annual filings parsed
+18:40:07 | INFO | KO: 10 annual filings parsed
+18:40:08 | INFO | PEP: 18 annual filings parsed
+18:40:08 | INFO | NFLX: 18 annual filings parsed
+18:40:08 | INFO | ADBE: 18 annual filings parsed
+18:40:08 | INFO | WMT: 18 annual filings parsed
+18:40:08 | INFO | CRM: 18 annual filings parsed
+18:40:08 | INFO | TMO: 9 annual filings parsed
+18:40:08 | INFO | ABT: 15 annual filings parsed
+18:40:09 | INFO | COST: 15 annual filings parsed
+18:40:09 | INFO | AVGO: 5 annual filings parsed
+18:40:09 | INFO | NKE: 17 annual filings parsed
+18:42:24 | INFO | NumExpr defaulting to 8 threads.
+18:42:31 | INFO | ============================================================
+18:42:31 | INFO |   SENTINEL — Financial Anomaly Detection Engine
+18:42:31 | INFO |   Training Pipeline
+18:42:31 | INFO | ============================================================
+18:42:31 | INFO | 
+[1/5] Pulling financial data from SEC EDGAR...
+18:42:31 | INFO | Using random sample of 200 S&P 500 tickers...
+18:42:31 | INFO | PEP: 18 annual filings parsed
+18:42:31 | INFO | AMZN: 18 annual filings parsed
+18:42:32 | INFO | AAPL: 17 annual filings parsed
+18:42:32 | INFO | WMT: 18 annual filings parsed
+18:42:32 | INFO | JNJ: 8 annual filings parsed
+18:42:32 | INFO | JPM: 18 annual filings parsed
+18:42:32 | INFO | CRM: 18 annual filings parsed
+18:42:32 | INFO | META: 15 annual filings parsed
+18:42:32 | INFO | AVGO: 5 annual filings parsed
+18:42:33 | INFO | CSCO: 15 annual filings parsed
+18:42:33 | INFO | GOOGL: 12 annual filings parsed
+18:42:33 | INFO | PFE: 16 annual filings parsed
+18:42:33 | INFO | MA: 6 annual filings parsed
+18:42:33 | INFO | MSFT: 15 annual filings parsed
+18:42:33 | INFO | COST: 15 annual filings parsed
+18:42:33 | INFO | XOM: 15 annual filings parsed
+18:42:34 | INFO | NFLX: 18 annual filings parsed
+18:42:34 | INFO | NKE: 17 annual filings parsed
+18:42:34 | INFO | TMO: 9 annual filings parsed
+18:42:34 | INFO | V: 18 annual filings parsed
+18:42:34 | INFO | BAC: 16 annual filings parsed
+18:42:34 | INFO | UNH: 18 annual filings parsed
+18:42:34 | INFO | HD: 18 annual filings parsed
+18:42:34 | INFO | NVDA: 18 annual filings parsed
+18:42:35 | INFO | TSLA: 14 annual filings parsed
+18:42:35 | INFO | ADBE: 18 annual filings parsed
+18:42:35 | INFO | ABT: 15 annual filings parsed
+18:42:35 | INFO | PG: 18 annual filings parsed
+18:42:35 | INFO | DIS: 3 annual filings parsed
+18:42:35 | INFO | KO: 10 annual filings parsed
+18:42:35 | INFO | Retrieved 439 company-years across 30 companies
+18:42:35 | INFO | Saved to data/processed/financials.parquet
+18:42:35 | INFO | Retrieved 439 company-years across 30 companies
+18:42:35 | INFO | 
+[2/5] Engineering features...
+18:42:35 | INFO | Engineering features for 439 company-years...
+18:42:36 | INFO | ✓ Beneish M-Score computed
+18:42:36 | INFO | ✓ Altman Z-Score computed
+18:42:36 | INFO | ✓ Earnings quality features computed
+18:42:36 | INFO | ✓ Accruals features computed
+18:42:36 | INFO | ✓ Revenue quality features computed
+18:42:36 | INFO | ✓ Leverage & liquidity features computed
+18:42:36 | INFO | ✓ Profitability features computed
+18:42:36 | INFO | ✓ Temporal features computed
+18:42:36 | INFO | ✓ Peer normalisation computed
+18:42:36 | INFO | Feature matrix: 355 rows × 88 features
+18:42:36 | INFO | Feature matrix: 355 rows × 88 features
+18:42:36 | INFO | Features: ['gross_profit', 'operating_income', 'rd_expense', 'sga_expense', 'depreciation', 'current_assets', 'total_liabilities', 'current_liabilities', 'stockholders_equity', 'retained_earnings']... (and 78 more)
+18:42:36 | INFO | 
+[3/5] Training anomaly detection models...
+18:42:36 | INFO | Using device: cpu
+18:42:36 | INFO | Fitting SentinelModel on 355 samples × 88 features...
+18:42:36 | INFO | Training Isolation Forest...
+18:42:37 | INFO |   Isolation Forest: score range [0.341, 0.611]
+18:42:37 | INFO | Training Autoencoder...
+18:42:40 | INFO |   Epoch  20/80 | Loss: 1506.98172
+18:42:40 | INFO |   Epoch  40/80 | Loss: 1440.01482
+18:42:40 | INFO |   Epoch  60/80 | Loss: 1366.53556
+18:42:41 | INFO |   Epoch  80/80 | Loss: 1299.33500
+18:42:41 | INFO |   Autoencoder: recon error range [0.2673, 157045.1719]
+18:42:41 | INFO | ✓ SentinelModel fitted
+18:42:41 | INFO | 
+[4/5] Scoring training data...
+18:42:41 | INFO | 
+Score distribution:
+18:42:41 | INFO |   RED   :     1 (0.3%)
+18:42:41 | INFO |   AMBER :     2 (0.6%)
+18:42:41 | INFO |   GREEN :   352 (99.2%)
+18:42:41 | INFO | 
+Top 10 most anomalous company-years:
+18:42:41 | INFO | 
+ticker  fiscal_year  sentinel_score  iso_score  ae_score risk_tier
+  AMZN         2012            66.1       15.2     100.0       RED
+  TSLA         2012            40.1      100.0       0.2     AMBER
+  TSLA         2013            38.1       94.8       0.3     AMBER
+  NVDA         2025            32.1       79.3       0.5     GREEN
+  AAPL         2021            30.6       76.5       0.0     GREEN
+  NVDA         2019            30.6       69.6       4.6     GREEN
+  TSLA         2016            29.8       74.2       0.1     GREEN
+  TSLA         2011            29.3       73.2       0.1     GREEN
+ GOOGL         2025            29.2       56.9      10.7     GREEN
+  MSFT         2016            28.0       61.4       5.8     GREEN
+18:42:41 | INFO | 
+[5/5] Validating on known fraud cases...
+18:42:41 | INFO | Building fraud validation dataset...
+18:42:41 | ERROR | Ticker 'ENE' not found in SEC database
+18:42:41 | ERROR | Ticker 'WCOEQ' not found in SEC database
+18:42:41 | ERROR | Ticker 'TYCO' not found in SEC database
+18:42:41 | ERROR | Ticker 'HLTH' not found in SEC database
+18:42:41 | ERROR | Ticker 'LK' not found in SEC database
+18:42:41 | WARNING | No fraud cases retrieved
+18:42:41 | WARNING | Fraud validation data not available (delisted tickers)
+18:42:41 | INFO | 
+Saving model...
+18:42:41 | INFO | ✓ Model saved to models/weights/
+18:42:41 | INFO | 
+============================================================
+18:42:41 | INFO |   Training complete.
+18:42:41 | INFO |   Run the dashboard: streamlit run dashboard/app.py
+18:42:41 | INFO | ============================================================
