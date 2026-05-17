@@ -1,0 +1,9 @@
+models/weights/
+data/raw/
+data/processed/
+*.parquet
+*.pkl
+*.pt
+__pycache__/
+.DS_Store
+sentinel_training.log
