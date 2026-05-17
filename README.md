@@ -220,6 +220,6 @@ Techniques and methodology breakdown
 - **ML explainability:** SHAP TreeExplainer, feature attribution, human-readable summaries
 - **Statistical rigour:** RobustScaler preprocessing, peer-group normalisation, calibrated score outputs
 - **System design:** Modular architecture, caching strategy, separation of concerns
-- **Deployment:** Interactive Streamlit dashboard with three distinct use cases
+- **Deployment:** Interactive Streamlit dashboard with three different use cases
 
 
