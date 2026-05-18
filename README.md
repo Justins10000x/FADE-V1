@@ -1,4 +1,4 @@
-# Project nickname: Sentinel
+# Project nickname: Sentinel 
 ### ML-Powered Financial Statement Anomaly Detection Engine
 
 Sentinel ingests SEC EDGAR financial filings, engineers institutional-grade accounting features, and runs an ensemble of unsupervised ML models to flag companies whose financial statements deviate anomalously from healthy peers — before fraud becomes public.
